@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rimjhim 👋
 
-<!--
-**rimjhim-barnwal/rimjhim-barnwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Computer Science student specializing in Artificial Intelligence & Machine Learning.
 
-Here are some ideas to get you started:
+I enjoy building software, especially backend applications, and I'm interested in how AI can be used to solve practical problems. Most of my learning happens by building projects and understanding how systems work behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+
+- Backend Development (Node.js & Express)
+- Data Structures & Algorithms
+- Cloud Computing & AWS
+- System Design
+
+### Exploring
+
+- Artificial Intelligence & Machine Learning
+- Natural Language Processing
+- Generative AI
+- Computer Vision
+
+### Building
+
+- Code Radar — Engineering Intelligence Platform
+- Flow Pilot — AI-assisted Operations Management Platform
+- More projects coming soon.
+
+Thanks for stopping by!
