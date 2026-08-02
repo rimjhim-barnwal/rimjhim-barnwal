@@ -21,7 +21,7 @@ I enjoy building software, especially backend applications, and I'm interested i
 ### Building
 
 - Code Radar — Engineering Intelligence Platform
-- Flow Pilot — AI-assisted Operations Management Platform
+- SupplySight — Procurement Intelligence Platform
 - More projects coming soon.
 
 Thanks for stopping by!
