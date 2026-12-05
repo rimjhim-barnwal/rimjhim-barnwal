@@ -20,7 +20,6 @@ I enjoy building software, especially backend applications, and I'm interested i
 
 ### Building
 
-- Code Radar — Engineering Intelligence Platform
 - SupplySight — Procurement Intelligence Platform
 - More projects coming soon.
 
