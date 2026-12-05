@@ -9,7 +9,7 @@ I enjoy building software, especially backend applications, and I'm interested i
 - Backend Development (Node.js & Express)
 - Data Structures & Algorithms
 - Cloud Computing & AWS
-- System Design
+- Fundamentals of System Design
 
 ### Exploring
 
